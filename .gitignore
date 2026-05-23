@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node / npm / pnpm
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# Python / pip
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Rust / Cargo
+target/
+
+# Scaffold local copies (if any project copies end up here)
+AGENTS.md
+tasks/
